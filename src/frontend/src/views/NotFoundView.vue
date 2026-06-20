@@ -1,0 +1,1 @@
+<template><section class="container section not-found"><p class="eyebrow">404</p><h1>That route does not exist.</h1><p class="lead">Return to the portfolio or explore selected work.</p><div class="hero-actions"><RouterLink class="button" to="/">Go home</RouterLink><RouterLink class="button button-secondary" to="/work">Selected work</RouterLink></div></section></template>

@@ -1,0 +1,5 @@
+<script setup lang="ts">
+import PageHeading from '@/components/PageHeading.vue'
+</script>
+
+<template><div class="container"><PageHeading eyebrow="Contact" title="Let’s talk about systems that have to work in the real world." description="I’m interested in technical solutions, implementation, integrations, technical support, and customer-facing software engineering roles involving .NET, TypeScript, and APIs." /></div><section class="container section-tight contact-grid"><a class="contact-card card" href="mailto:lauren@laureneggers.com"><span class="mono">EMAIL</span><div><h2>lauren@laureneggers.com</h2><p>Best for role inquiries and project conversations.</p></div><strong>↗</strong></a><a class="contact-card card" href="https://www.linkedin.com/in/laureneggers/"><span class="mono">LINKEDIN</span><div><h2>/in/laureneggers</h2><p>Experience, mutual context, and direct messages.</p></div><strong>↗</strong></a><a class="contact-card card" href="https://github.com/Aliecake"><span class="mono">GITHUB</span><div><h2>/Aliecake</h2><p>Source code and current engineering work.</p></div><strong>↗</strong></a></section></template>

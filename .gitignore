@@ -1,0 +1,48 @@
+node_modules/
+dist/
+.env
+.env.local
+*.user
+*.suo
+.vs/
+.vscode/
+bin/
+obj/
+local.settings.json
+*.db
+*.log
+
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Vite / Node
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# Test coverage
+coverage/
+.nyc_output/
+coverage/lcov.info
+TestResults/
+
+# .NET artifacts
+*.pdb
+*.dll
+publish/
+
+# Misc
+*.tgz
+.cache/
+.parcel-cache/
+
