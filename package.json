@@ -1,0 +1,15 @@
+{
+  "name": "lauren-eggers-portfolio-heroku",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x",
+    "npm": "11.x"
+  },
+  "scripts": {
+    "build": "npm --prefix src/frontend ci --include=dev && npm --prefix src/frontend run build",
+    "heroku-postbuild": "npm run build",
+    "start": "node server.mjs"
+  }
+}

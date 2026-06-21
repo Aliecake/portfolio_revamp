@@ -17,6 +17,7 @@
   },
   "devDependencies": {
     "@tsconfig/node22": "latest",
+    "@types/node": "latest",
     "@vue/tsconfig": "latest",
     "typescript": "latest",
     "vue-tsc": "latest"
